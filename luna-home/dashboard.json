@@ -1,0 +1,1346 @@
+{
+  "title": "Luna | Home",
+  "views": [
+    {
+      "title": "Início",
+      "path": "inicio",
+      "icon": "mdi:home-outline",
+      "type": "panel",
+      "theme": "Liquid Glass · Luna Home",
+      "cards": [
+        {
+          "type": "custom:luna-home-cartao",
+          "modo": "fusion"
+        }
+      ]
+    },
+    {
+      "title": "Luna AI",
+      "path": "luna-ai",
+      "icon": "mdi:creation",
+      "show_icon_and_title": true,
+      "type": "sections",
+      "max_columns": 3,
+      "dense_section_placement": true,
+      "theme": "Liquid Glass · Luna Home",
+      "sections": [
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "custom:luna-home-cartao",
+              "modo": "luna",
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Uma conversa, muitas possibilidades",
+              "icon": "mdi:chat-outline",
+              "heading_style": "title"
+            },
+            {
+              "type": "markdown",
+              "content": "Peça à Luna para cuidar da luz, consultar o HomeLab ou acessar as funções de mídia existentes.\n\nNo painel, escolha Luna AI no menu para conversar. A Central de Comando reúne a visão operacional.",
+              "text_only": true,
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            },
+            {
+              "type": "button",
+              "name": "Painel Luna",
+              "icon": "mdi:chat-outline",
+              "icon_height": "28px",
+              "show_state": false,
+              "tap_action": {
+                "action": "navigate",
+                "navigation_path": "/luna-painel/luna.html"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 6,
+                "rows": 2
+              }
+            },
+            {
+              "type": "button",
+              "name": "Central de Comando",
+              "icon": "mdi:view-dashboard-outline",
+              "icon_height": "28px",
+              "show_state": false,
+              "tap_action": {
+                "action": "navigate",
+                "navigation_path": "/luna"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 6,
+                "rows": 2
+              }
+            },
+            {
+              "type": "tile",
+              "entity": "assist_satellite.aurora_quarto_assist_satellite",
+              "name": "Satélite do quarto",
+              "tap_action": {
+                "action": "more-info"
+              },
+              "icon_tap_action": {
+                "action": "more-info"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            },
+            {
+              "type": "markdown",
+              "content": "O estado do satélite é independente da sessão web e da ponte Assistente. Um satélite ocioso não confirma que o microfone esteja capturando.",
+              "text_only": true,
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "custom:luna-home-cartao",
+              "modo": "atividade",
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            },
+            {
+              "type": "custom:luna-home-cartao",
+              "modo": "rede",
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Casa",
+      "path": "casa",
+      "icon": "mdi:home-heart",
+      "show_icon_and_title": true,
+      "type": "sections",
+      "max_columns": 3,
+      "dense_section_placement": true,
+      "theme": "Liquid Glass · Luna Home",
+      "sections": [
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Quarto",
+              "icon": "mdi:bed-king-outline",
+              "heading_style": "title"
+            },
+            {
+              "type": "tile",
+              "entity": "light.quarto_luz_do_quarto",
+              "name": "Luz do quarto",
+              "tap_action": {
+                "action": "more-info"
+              },
+              "icon_tap_action": {
+                "action": "toggle"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 12,
+                "rows": 2
+              },
+              "icon": "mdi:lightbulb-outline",
+              "color": "amber",
+              "features": [
+                {
+                  "type": "light-brightness"
+                }
+              ],
+              "features_position": "bottom"
+            },
+            {
+              "type": "tile",
+              "entity": "scene.quarto_leitura",
+              "name": "Leitura",
+              "tap_action": {
+                "action": "perform-action",
+                "perform_action": "scene.turn_on",
+                "target": {
+                  "entity_id": "scene.quarto_leitura"
+                },
+                "confirmation": {
+                  "text": "Ativar a cena Leitura no quarto? A iluminação será alterada."
+                }
+              },
+              "icon_tap_action": {
+                "action": "more-info"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 6,
+                "rows": 1
+              },
+              "icon": "mdi:book-open-page-variant-outline"
+            },
+            {
+              "type": "tile",
+              "entity": "scene.quarto_relaxar",
+              "name": "Relaxar",
+              "tap_action": {
+                "action": "perform-action",
+                "perform_action": "scene.turn_on",
+                "target": {
+                  "entity_id": "scene.quarto_relaxar"
+                },
+                "confirmation": {
+                  "text": "Ativar a cena Relaxar no quarto? A iluminação será alterada."
+                }
+              },
+              "icon_tap_action": {
+                "action": "more-info"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 6,
+                "rows": 1
+              },
+              "icon": "mdi:sofa-outline"
+            },
+            {
+              "type": "tile",
+              "entity": "scene.quarto_cinema",
+              "name": "Cinema",
+              "tap_action": {
+                "action": "perform-action",
+                "perform_action": "scene.turn_on",
+                "target": {
+                  "entity_id": "scene.quarto_cinema"
+                },
+                "confirmation": {
+                  "text": "Ativar a cena Cinema no quarto? A iluminação será alterada."
+                }
+              },
+              "icon_tap_action": {
+                "action": "more-info"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 6,
+                "rows": 1
+              },
+              "icon": "mdi:movie-open-outline"
+            },
+            {
+              "type": "tile",
+              "entity": "scene.quarto_boa_noite",
+              "name": "Boa noite",
+              "tap_action": {
+                "action": "perform-action",
+                "perform_action": "scene.turn_on",
+                "target": {
+                  "entity_id": "scene.quarto_boa_noite"
+                },
+                "confirmation": {
+                  "text": "Ativar a cena Boa noite no quarto? A iluminação será alterada."
+                }
+              },
+              "icon_tap_action": {
+                "action": "more-info"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 6,
+                "rows": 1
+              },
+              "icon": "mdi:moon-waning-crescent"
+            },
+            {
+              "type": "tile",
+              "entity": "scene.quarto_luz_maxima",
+              "name": "Luz máxima",
+              "tap_action": {
+                "action": "perform-action",
+                "perform_action": "scene.turn_on",
+                "target": {
+                  "entity_id": "scene.quarto_luz_maxima"
+                },
+                "confirmation": {
+                  "text": "Ativar a cena Luz máxima no quarto? A iluminação será alterada."
+                }
+              },
+              "icon_tap_action": {
+                "action": "more-info"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 6,
+                "rows": 1
+              },
+              "icon": "mdi:brightness-7"
+            },
+            {
+              "type": "tile",
+              "entity": "scene.quarto_dormir",
+              "name": "Dormir",
+              "tap_action": {
+                "action": "perform-action",
+                "perform_action": "scene.turn_on",
+                "target": {
+                  "entity_id": "scene.quarto_dormir"
+                },
+                "confirmation": {
+                  "text": "Ativar a cena Dormir no quarto? A iluminação será alterada."
+                }
+              },
+              "icon_tap_action": {
+                "action": "more-info"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 6,
+                "rows": 1
+              },
+              "icon": "mdi:sleep"
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Ambientes",
+              "icon": "mdi:floor-plan",
+              "heading_style": "title"
+            },
+            {
+              "type": "markdown",
+              "content": "### Tudo no lugar\nO quarto possui iluminação e cenas conectadas. Sala de estar e cozinha estão cadastradas; ainda não há controles domésticos disponíveis nessas áreas.",
+              "text_only": true,
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            },
+            {
+              "type": "tile",
+              "entity": "binary_sensor.tv_box_luna",
+              "name": "TV Box · acesso à rede",
+              "tap_action": {
+                "action": "more-info"
+              },
+              "icon_tap_action": {
+                "action": "more-info"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            },
+            {
+              "type": "button",
+              "name": "Dispositivos",
+              "icon": "mdi:devices",
+              "icon_height": "28px",
+              "show_state": false,
+              "tap_action": {
+                "action": "navigate",
+                "navigation_path": "/config/devices/dashboard"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 6,
+                "rows": 2
+              }
+            },
+            {
+              "type": "button",
+              "name": "Multimídia",
+              "icon": "mdi:television-play",
+              "icon_height": "28px",
+              "show_state": false,
+              "tap_action": {
+                "action": "navigate",
+                "navigation_path": "/luna-home/multimidia"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 6,
+                "rows": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "history-graph",
+              "title": "Luz do quarto · últimas 12 horas",
+              "hours_to_show": 12,
+              "entities": [
+                {
+                  "entity": "light.quarto_luz_do_quarto",
+                  "name": "Iluminação"
+                }
+              ]
+            },
+            {
+              "type": "custom:luna-home-cartao",
+              "modo": "rotinas",
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Clima",
+      "path": "clima",
+      "icon": "mdi:weather-partly-cloudy",
+      "show_icon_and_title": true,
+      "type": "sections",
+      "max_columns": 3,
+      "dense_section_placement": true,
+      "theme": "Liquid Glass · Luna Home",
+      "sections": [
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "custom:luna-home-cartao",
+              "modo": "clima_graficos",
+              "grid_options": {
+                "columns": "full",
+                "rows": "auto"
+              }
+            }
+          ],
+          "column_span": 2
+        },
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "custom:luna-home-cartao",
+              "modo": "clima_detalhes",
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Outra perspectiva",
+              "icon": "mdi:weather-cloudy",
+              "heading_style": "title"
+            },
+            {
+              "type": "weather-forecast",
+              "entity": "weather.forecast_casa",
+              "name": "Met.no · fonte complementar",
+              "show_current": true,
+              "show_forecast": false
+            },
+            {
+              "type": "markdown",
+              "content": "Open-Meteo reúne a previsão principal e os acumulados por dia de Brasília. Met.no permanece como perspectiva complementar; não foi medida superioridade de precisão entre os provedores.\n\nTemperatura, sensação e precipitação são estimativas de modelos, não medições de uma estação em casa.",
+              "text_only": true,
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            },
+            {
+              "type": "tile",
+              "entity": "sensor.sun_next_setting",
+              "name": "Próximo pôr do sol",
+              "tap_action": {
+                "action": "more-info"
+              },
+              "icon_tap_action": {
+                "action": "more-info"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Multimídia",
+      "path": "multimidia",
+      "icon": "mdi:play-circle-outline",
+      "show_icon_and_title": true,
+      "type": "sections",
+      "max_columns": 3,
+      "dense_section_placement": true,
+      "theme": "Liquid Glass · Luna Home",
+      "sections": [
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "custom:luna-home-cartao",
+              "modo": "midia",
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            },
+            {
+              "type": "tile",
+              "entity": "binary_sensor.tv_box_luna",
+              "name": "TV Box · rede",
+              "tap_action": {
+                "action": "more-info"
+              },
+              "icon_tap_action": {
+                "action": "more-info"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Player Kodi",
+              "icon": "mdi:kodi",
+              "heading_style": "title"
+            },
+            {
+              "type": "tile",
+              "entity": "media_player.192_168_3_212",
+              "name": "Kodi · quarto",
+              "tap_action": {
+                "action": "more-info"
+              },
+              "icon_tap_action": {
+                "action": "more-info"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              },
+              "icon": "mdi:kodi",
+              "state_content": [
+                "state",
+                "media_title"
+              ],
+              "features_position": "bottom",
+              "features": [
+                {
+                  "type": "media-player-playback",
+                  "controls": [
+                    "media_play_pause",
+                    "media_stop"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "conditions": [
+                {
+                  "condition": "state",
+                  "entity": "media_player.192_168_3_212",
+                  "state": [
+                    "playing",
+                    "paused",
+                    "buffering"
+                  ]
+                }
+              ],
+              "card": {
+                "type": "tile",
+                "entity": "media_player.192_168_3_212",
+                "name": "Volume do Kodi",
+                "tap_action": {
+                  "action": "more-info"
+                },
+                "icon_tap_action": {
+                  "action": "more-info"
+                },
+                "hold_action": {
+                  "action": "none"
+                },
+                "double_tap_action": {
+                  "action": "none"
+                },
+                "grid_options": {
+                  "columns": 12,
+                  "rows": "auto"
+                },
+                "features_position": "bottom",
+                "features": [
+                  {
+                    "type": "media-player-volume-slider"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "markdown",
+              "content": "O Home Assistant publica o volume quando há player ativo. Nenhum conteúdo inicia ao abrir esta página. A abertura de apps depende do Android TV Remote e pode mudar o foco da TV.",
+              "text_only": true,
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            },
+            {
+              "type": "tile",
+              "entity": "script.abrir_kodi_na_tv_do_quarto",
+              "name": "Abrir Kodi",
+              "tap_action": {
+                "action": "perform-action",
+                "perform_action": "script.turn_on",
+                "target": {
+                  "entity_id": "script.abrir_kodi_na_tv_do_quarto"
+                },
+                "confirmation": {
+                  "text": "Abrir Kodi? Esta ação pode mudar o aplicativo e o foco da TV."
+                }
+              },
+              "icon_tap_action": {
+                "action": "more-info"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              },
+              "icon": "mdi:kodi"
+            },
+            {
+              "type": "tile",
+              "entity": "script.abrir_youtube_na_tv_do_quarto",
+              "name": "Abrir YouTube",
+              "tap_action": {
+                "action": "perform-action",
+                "perform_action": "script.turn_on",
+                "target": {
+                  "entity_id": "script.abrir_youtube_na_tv_do_quarto"
+                },
+                "confirmation": {
+                  "text": "Abrir YouTube? Esta ação pode mudar o aplicativo e o foco da TV."
+                }
+              },
+              "icon_tap_action": {
+                "action": "more-info"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              },
+              "icon": "mdi:youtube"
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Sua central de mídia",
+              "icon": "mdi:movie-open-outline",
+              "heading_style": "title"
+            },
+            {
+              "type": "markdown",
+              "content": "Filmes, séries e controles continuam na Luna. Abra a central e escolha Media Center no menu, com os fluxos de autorização e confirmação já implementados.",
+              "text_only": true,
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            },
+            {
+              "type": "button",
+              "name": "Abrir central Luna",
+              "icon": "mdi:play-box-outline",
+              "icon_height": "28px",
+              "show_state": false,
+              "tap_action": {
+                "action": "navigate",
+                "navigation_path": "/luna"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 6,
+                "rows": 2
+              }
+            },
+            {
+              "type": "button",
+              "name": "Biblioteca do HA",
+              "icon": "mdi:music-box-outline",
+              "icon_height": "28px",
+              "show_state": false,
+              "tap_action": {
+                "action": "navigate",
+                "navigation_path": "/media-browser"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 6,
+                "rows": 2
+              }
+            },
+            {
+              "type": "custom:luna-home-cartao",
+              "modo": "servicos_resumo",
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "HomeLab",
+      "path": "homelab",
+      "icon": "mdi:server-outline",
+      "show_icon_and_title": true,
+      "type": "sections",
+      "max_columns": 3,
+      "dense_section_placement": true,
+      "theme": "Liquid Glass · Luna Home",
+      "sections": [
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "custom:luna-home-cartao",
+              "modo": "homelab",
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            },
+            {
+              "type": "custom:luna-home-cartao",
+              "modo": "rede",
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "custom:luna-home-cartao",
+              "modo": "windows",
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            },
+            {
+              "type": "custom:luna-home-cartao",
+              "modo": "discos",
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "custom:luna-home-cartao",
+              "modo": "servicos_resumo",
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            },
+            {
+              "type": "button",
+              "name": "Mais detalhes na Luna",
+              "icon": "mdi:server-network",
+              "icon_height": "28px",
+              "show_state": false,
+              "tap_action": {
+                "action": "navigate",
+                "navigation_path": "/luna"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 6,
+                "rows": 2
+              }
+            },
+            {
+              "type": "markdown",
+              "content": "Na central, escolha Infraestrutura para explorar os computadores e o histórico.",
+              "text_only": true,
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "custom:luna-home-cartao",
+              "modo": "historico",
+              "grid_options": {
+                "columns": "full",
+                "rows": "auto"
+              }
+            }
+          ],
+          "column_span": 2
+        },
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "history-graph",
+              "title": "CPU e RAM · PC Principal",
+              "hours_to_show": 3,
+              "entities": [
+                {
+                  "entity": "sensor.usuario_amd_ryzen_9_5900x_cpu_total_load",
+                  "name": "CPU"
+                },
+                {
+                  "entity": "sensor.usuario_total_memory_memory_load",
+                  "name": "RAM"
+                }
+              ]
+            },
+            {
+              "type": "markdown",
+              "content": "Histórico registrado pelo Home Assistant. Lacunas representam ausência de amostras; os valores atuais acima vencem após 120 segundos.",
+              "text_only": true,
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Automações",
+      "path": "automacoes",
+      "icon": "mdi:auto-fix",
+      "show_icon_and_title": true,
+      "type": "sections",
+      "max_columns": 3,
+      "dense_section_placement": true,
+      "theme": "Liquid Glass · Luna Home",
+      "sections": [
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Luz e ambientes",
+              "icon": "mdi:lightbulb-auto-outline",
+              "heading_style": "title"
+            },
+            {
+              "type": "tile",
+              "entity": "scene.quarto_leitura",
+              "name": "Leitura",
+              "tap_action": {
+                "action": "perform-action",
+                "perform_action": "scene.turn_on",
+                "target": {
+                  "entity_id": "scene.quarto_leitura"
+                },
+                "confirmation": {
+                  "text": "Ativar a cena Leitura no quarto? A iluminação será alterada."
+                }
+              },
+              "icon_tap_action": {
+                "action": "more-info"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 6,
+                "rows": 1
+              },
+              "icon": "mdi:book-open-page-variant-outline"
+            },
+            {
+              "type": "tile",
+              "entity": "scene.quarto_relaxar",
+              "name": "Relaxar",
+              "tap_action": {
+                "action": "perform-action",
+                "perform_action": "scene.turn_on",
+                "target": {
+                  "entity_id": "scene.quarto_relaxar"
+                },
+                "confirmation": {
+                  "text": "Ativar a cena Relaxar no quarto? A iluminação será alterada."
+                }
+              },
+              "icon_tap_action": {
+                "action": "more-info"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 6,
+                "rows": 1
+              },
+              "icon": "mdi:sofa-outline"
+            },
+            {
+              "type": "tile",
+              "entity": "scene.quarto_cinema",
+              "name": "Cinema",
+              "tap_action": {
+                "action": "perform-action",
+                "perform_action": "scene.turn_on",
+                "target": {
+                  "entity_id": "scene.quarto_cinema"
+                },
+                "confirmation": {
+                  "text": "Ativar a cena Cinema no quarto? A iluminação será alterada."
+                }
+              },
+              "icon_tap_action": {
+                "action": "more-info"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 6,
+                "rows": 1
+              },
+              "icon": "mdi:movie-open-outline"
+            },
+            {
+              "type": "tile",
+              "entity": "scene.quarto_boa_noite",
+              "name": "Boa noite",
+              "tap_action": {
+                "action": "perform-action",
+                "perform_action": "scene.turn_on",
+                "target": {
+                  "entity_id": "scene.quarto_boa_noite"
+                },
+                "confirmation": {
+                  "text": "Ativar a cena Boa noite no quarto? A iluminação será alterada."
+                }
+              },
+              "icon_tap_action": {
+                "action": "more-info"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 6,
+                "rows": 1
+              },
+              "icon": "mdi:moon-waning-crescent"
+            },
+            {
+              "type": "tile",
+              "entity": "automation.aurora_controle_da_luz_do_quarto",
+              "name": "Controle da luz do quarto",
+              "tap_action": {
+                "action": "more-info"
+              },
+              "icon_tap_action": {
+                "action": "more-info"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              },
+              "icon": "mdi:lightbulb-auto-outline",
+              "state_content": [
+                "state",
+                "last_triggered"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Rotinas da Luna",
+              "icon": "mdi:creation",
+              "heading_style": "title"
+            },
+            {
+              "type": "tile",
+              "entity": "automation.aurora_identidade_e_capacidades",
+              "name": "Identidade e capacidades da Luna",
+              "tap_action": {
+                "action": "more-info"
+              },
+              "icon_tap_action": {
+                "action": "more-info"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              },
+              "state_content": [
+                "state",
+                "last_triggered"
+              ]
+            },
+            {
+              "type": "tile",
+              "entity": "automation.jarvis_pesquisar_filmes",
+              "name": "Pesquisar filmes na TV",
+              "tap_action": {
+                "action": "more-info"
+              },
+              "icon_tap_action": {
+                "action": "more-info"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              },
+              "state_content": [
+                "state",
+                "last_triggered"
+              ]
+            },
+            {
+              "type": "button",
+              "name": "Automações do HA",
+              "icon": "mdi:auto-fix",
+              "icon_height": "28px",
+              "show_state": false,
+              "tap_action": {
+                "action": "navigate",
+                "navigation_path": "/config/automation/dashboard"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 6,
+                "rows": 2
+              }
+            },
+            {
+              "type": "button",
+              "name": "Abrir central Luna",
+              "icon": "mdi:timeline-outline",
+              "icon_height": "28px",
+              "show_state": false,
+              "tap_action": {
+                "action": "navigate",
+                "navigation_path": "/luna"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 6,
+                "rows": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Acesso à mídia",
+              "icon": "mdi:television-play",
+              "heading_style": "title"
+            },
+            {
+              "type": "tile",
+              "entity": "script.abrir_kodi_na_tv_do_quarto",
+              "name": "Abrir Kodi",
+              "tap_action": {
+                "action": "perform-action",
+                "perform_action": "script.turn_on",
+                "target": {
+                  "entity_id": "script.abrir_kodi_na_tv_do_quarto"
+                },
+                "confirmation": {
+                  "text": "Abrir Kodi? Esta ação pode mudar o aplicativo e o foco da TV."
+                }
+              },
+              "icon_tap_action": {
+                "action": "more-info"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              },
+              "icon": "mdi:kodi"
+            },
+            {
+              "type": "tile",
+              "entity": "script.abrir_youtube_na_tv_do_quarto",
+              "name": "Abrir YouTube",
+              "tap_action": {
+                "action": "perform-action",
+                "perform_action": "script.turn_on",
+                "target": {
+                  "entity_id": "script.abrir_youtube_na_tv_do_quarto"
+                },
+                "confirmation": {
+                  "text": "Abrir YouTube? Esta ação pode mudar o aplicativo e o foco da TV."
+                }
+              },
+              "icon_tap_action": {
+                "action": "more-info"
+              },
+              "hold_action": {
+                "action": "none"
+              },
+              "double_tap_action": {
+                "action": "none"
+              },
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              },
+              "icon": "mdi:youtube"
+            },
+            {
+              "type": "markdown",
+              "content": "Automações mostram o estado habilitado e a última execução observada. Abrir detalhes não dispara uma rotina. As cenas e os scripts pedem confirmação antes de atuar.",
+              "text_only": true,
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "custom:luna-home-cartao",
+              "modo": "rotinas",
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

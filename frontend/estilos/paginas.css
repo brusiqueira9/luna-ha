@@ -1,0 +1,154 @@
+/* Páginas operacionais: extensão dos materiais unificados Luna Fusion (ha-fusion). */
+.pagina-operacional{--pagina-fundo:#13161f;--pagina-elevada:#1a1e2a;--pagina-linha:#222736;--pagina-nota:#9ba5b8;min-width:0;gap:14px!important;padding-bottom:20px;align-content:start}
+.pagina-operacional :is(section,article,header,form,figure,details){min-width:0}
+.pagina-operacional .painel{position:relative;border:1px solid var(--pagina-linha);border-radius:18px;background:var(--pagina-fundo);padding:18px;box-shadow:none}
+.pagina-operacional .painel::after{display:none}
+.pagina-operacional .painel-cabecalho{display:flex;flex-direction:row;align-items:baseline;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;margin:0 0 16px;padding:0 5px 10px 0;border-bottom:1px solid #1a1e2a}
+.pagina-operacional .painel-cabecalho h2{font-size:13px;line-height:1.5;letter-spacing:-.01em;text-transform:none;color:#f4f6fa;font-weight:650}
+.pagina-operacional .painel-cabecalho .nota{max-width:46ch;text-align:left;font-size:11.5px;line-height:1.6;color:var(--pagina-nota);margin:0}
+.pagina-operacional .nota{color:var(--pagina-nota);font-size:11.5px;line-height:1.65}
+.pagina-operacional .status{font-size:11.5px;line-height:1.6;white-space:normal;overflow-wrap:anywhere}
+.pagina-operacional .status-ok{color:#32c98e}.pagina-operacional .status-alerta{color:#e5a540}.pagina-operacional .status-neutro{color:#9ba5b8}
+.pagina-operacional .botao{min-height:38px;border-radius:12px;border-color:#222736;background:#1a1e2a;color:#f4f6fa;font-size:12.5px;font-weight:600;padding:8px 14px;transition:background-color .18s,border-color .18s}
+.pagina-operacional .botao:hover:not(:disabled){background:#222736;border-color:#38c3e3}
+.pagina-operacional .botao-primario{color:#11131a;background:#f2ede4;border-color:#f2ede4}
+.pagina-operacional .botao-primario:hover:not(:disabled){background:#ffffff;border-color:#ffffff;color:#11131a}
+.pagina-operacional .botao-sutil{background:#08090d}.pagina-operacional .botao-perigo{background:#341c24;border-color:#783344;color:#ffd0d6}
+.pagina-operacional :is(button,input,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid #38c3e3;outline-offset:3px}
+.pagina-operacional :is(button,input,select,textarea):disabled{opacity:.45;cursor:not-allowed}
+.pagina-operacional :is(input,select,textarea){min-width:0;max-width:100%;border:1px solid #222736;border-radius:12px;background:#08090d;color:#f4f6fa;font:inherit;padding:9px 12px;accent-color:#e5a540;caret-color:#38c3e3}
+.pagina-operacional :is(input,textarea)::placeholder{color:#687185;opacity:1}
+.pagina-operacional input[type=range]{width:100%;min-height:36px;padding:0}.pagina-operacional input[type=checkbox]{min-height:0;flex:none}
+.pagina-operacional .campo-rotulo{font-size:11px;color:#9ba5b8}.pagina-operacional .campo{gap:7px}
+.pagina-operacional .barra-acoes{gap:8px}.pagina-operacional .segmentos{border:0;border-radius:12px;background:#08090d;padding:4px}
+.pagina-operacional .segmentos .botao[aria-pressed=true],.pagina-operacional .botao.selecionado{background:#f2ede4;color:#11131a;border-color:#f2ede4}
+.pagina-operacional .linha-dado{padding:12px 0;border-color:#1a1e2a;overflow-wrap:anywhere}
+.pagina-operacional .linha-dado :is(strong,h3){font-size:13px}.pagina-operacional .linha-dado code{font-size:10px;color:#9ba5b8;overflow-wrap:anywhere}
+.pagina-operacional .estado-vazio{padding:18px 0}.pagina-operacional .estado-vazio h3{font-size:15px;color:#f4f6fa}.pagina-operacional .estado-vazio p{font-size:12px;line-height:1.7;color:#9ba5b8}
+.pagina-operacional summary{min-height:38px;padding:10px 0;font-size:12px;line-height:1.6;color:#e5a540;cursor:pointer}
+.pagina-operacional details[open]>summary{margin-bottom:10px;color:#f2ede4}.pagina-operacional :is(.rolagem-tabela,.lista-atividade,.transcricao){scrollbar-width:thin;scrollbar-color:#222736 #08090d}
+.pagina-contexto{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:6px 0 12px;border-bottom:1px solid #1a1e2a}
+.pagina-contexto-titulo{display:flex;align-items:center;gap:10px}.pagina-contexto-titulo svg{width:22px;height:22px;color:#e5a540}.pagina-contexto h2{font-size:18px;letter-spacing:-.02em;line-height:1.4}
+
+/* Conversa: leitura e composição no mesmo plano; o núcleo mantém seu ciclo real. */
+.pagina-operacional.assistente-sessao .cabecalho-assistente{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px 16px;padding:8px 0 10px;border-bottom:1px solid #1a1e2a}
+.pagina-operacional.assistente-sessao .cabecalho-assistente h2{font-size:18px;line-height:1.4;letter-spacing:-.02em;margin:0}
+.pagina-operacional.assistente-sessao .cabecalho-assistente>.nota{margin:0;font-size:11px}
+.pagina-operacional.assistente-sessao .assistente-palco{display:grid;grid-template-columns:minmax(220px,.8fr) minmax(0,1.2fr);gap:12px;height:clamp(430px,calc(100dvh - 236px),740px);min-height:0}
+.pagina-operacional.assistente-sessao :is(.assistente-core-panel,.assistente-dialogo){border:0;border-radius:18px;background:#13161f;overflow:hidden;min-width:0}
+.pagina-operacional.assistente-sessao .assistente-core-panel{display:flex;flex-direction:column;height:100%;background:radial-gradient(ellipse at 50% 43%,rgba(229,165,64,.14),transparent 66%),#08090d}
+.pagina-operacional.assistente-sessao :is(.assistente-core-cabecalho,.assistente-dialogo-cabecalho){padding:11px 14px;border-bottom:1px solid #1a1e2a;background:#13161f}
+.pagina-operacional.assistente-sessao .telemetria-eyebrow{font:10px 'JetBrains Mono',monospace;letter-spacing:.1em;color:#9ba5b8}
+.pagina-operacional.assistente-sessao .assistente-core-orbita{flex:1;min-height:100px;width:100%;height:auto;filter:none}
+.pagina-operacional.assistente-sessao .assistente-core-orbita .core-marca{width:112px;height:112px}
+.pagina-operacional.assistente-sessao .assistente-core-leitura{padding:16px 14px;min-height:78px;border-top:1px solid #1a1e2a;background:#13161f}
+.pagina-operacional.assistente-sessao .assistente-estado{color:#f2ede4;font:12px 'JetBrains Mono',monospace;letter-spacing:.1em}
+.pagina-operacional.assistente-sessao .assistente-detalhe{font-size:11px;line-height:1.7;color:#9ba5b8;max-width:38ch;margin-top:8px}
+.pagina-operacional.assistente-sessao .assistente-audio{padding:10px 14px;border-top:1px solid #1a1e2a;background:#08090d}
+.pagina-operacional.assistente-sessao .assistente-dialogo{display:flex;flex-direction:column;height:100%;min-height:0}
+.pagina-operacional.assistente-sessao .assistente-dialogo .transcricao{flex:1 1 auto;min-height:130px;padding:18px;scroll-padding:18px;overflow-y:auto}
+.pagina-operacional.assistente-sessao .mensagem .autor{font-size:11px;color:#e5a540;letter-spacing:.04em}
+.pagina-operacional.assistente-sessao .assistente-dialogo .mensagem p{font-size:14px;line-height:1.8;color:#f4f6fa}
+.pagina-operacional.assistente-sessao .assistente-dialogo .mensagem-usuario{background:#1a1e2a;border:0;border-radius:14px;max-width:92%}
+.pagina-operacional.assistente-sessao .compositor{position:static;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:12px;border-top:1px solid #1a1e2a;background:#13161f;margin:0}
+.pagina-operacional.assistente-sessao .compositor textarea{min-height:60px;max-height:110px;resize:vertical;font-size:14px}
+.pagina-operacional.assistente-sessao .assistente-controles{padding:0 12px 12px;background:#13161f;border:0;gap:8px}
+.pagina-operacional.assistente-sessao :is(.assistente-contextos,.assistente-eventos){background:#13161f;border:0;border-radius:14px}
+.pagina-operacional.assistente-sessao :is(.assistente-contextos,.assistente-eventos)>summary{padding:9px 14px;font-size:11px}
+.pagina-operacional.assistente-sessao[data-estado=erro] .assistente-core-panel,.pagina-operacional.assistente-sessao[data-estado=desconectada] .assistente-core-panel{border-color:#e5a540}
+.pagina-operacional.assistente-sessao:is([data-estado=erro],[data-estado=desconectada]) .assistente-estado{color:#e5a540}
+
+/* Infraestrutura: instrumentos atuais, análise e operações protegidas separados. */
+.pagina-operacional.infra-cinema{display:grid;grid-template-columns:repeat(12,minmax(0,1fr))}
+.pagina-operacional.infra-cinema> *{grid-column:1/-1}
+.pagina-operacional .infra-seletor{display:flex;gap:8px;flex-wrap:wrap;margin:0}
+.pagina-operacional .infra-cabecalho{padding:10px 0;border-block:1px solid #1a1e2a;align-items:center;gap:16px}
+.pagina-operacional .infra-titulo h2{font-size:22px;letter-spacing:-.025em;margin:3px 0}.pagina-operacional .infra-titulo .command-kicker{font-size:10px;color:#9ba5b8;letter-spacing:.09em}
+.pagina-operacional .infra-meta{gap:6px;min-width:0}.pagina-operacional .infra-meta .nota{font-size:10px}
+.pagina-operacional .infra-stage{display:contents}.pagina-operacional .infra-instrumentos-principais{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.pagina-operacional .infra-gauge{background:#13161f;border:0;border-radius:16px;min-width:0;padding:14px}
+.pagina-operacional .infra-gauge-cabecalho{gap:6px;flex-wrap:wrap}.pagina-operacional .infra-gauge-cabecalho .nota{font-size:9px;letter-spacing:.07em}
+.pagina-operacional .infra-gauge-visual{height:148px;max-width:180px;margin:4px auto 0}.pagina-operacional .infra-gauge-centro strong{font-size:24px;letter-spacing:-.02em;color:#f2ede4}
+.pagina-operacional .infra-gauge-centro span{font-size:10px;letter-spacing:.08em;color:#9ba5b8}.pagina-operacional .infra-gauge-trilho{stroke:#222736}.pagina-operacional .infra-gauge-progresso{stroke:#e5a540}
+.pagina-operacional .infra-recursos{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pagina-operacional .infra-recursos .painel{padding:14px}.pagina-operacional .infra-recursos .lista-medidas{grid-template-columns:1fr 1fr;gap:14px}
+.pagina-operacional .infra-recursos .infra-gauge{border:0;padding:0;background:none;display:flex;align-items:center;gap:16px;justify-content:space-between}
+.pagina-operacional .infra-recursos .infra-gauge-visual{height:95px;width:100px;flex:none;margin:0}.pagina-operacional .infra-recursos .infra-gauge-centro strong{font-size:17px}
+.pagina-operacional .infra-analitica{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.7fr) minmax(220px,.8fr);gap:12px}
+.pagina-operacional .infra-analitica .painel{background:var(--pagina-fundo);padding:16px;border-color:var(--pagina-linha)}
+.pagina-operacional .infra-historico-grid{gap:10px}.pagina-operacional .infra-sparkline{background:#08090d;border-color:#1a1e2a}.pagina-operacional .infra-sparkline figcaption{font-size:11px;color:#9ba5b8}
+.pagina-operacional .infra-servicos-observados{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}.pagina-operacional .infra-servicos-observados>.painel-cabecalho{grid-column:1/-1}
+.pagina-operacional .infra-zona-perigo{border-color:#74504a;background:#221d24}.pagina-operacional .infra-zona-perigo .painel-cabecalho h2{color:#e5a540}
+
+/* Serviços: inventário principal, estado systemd e interfaces ao lado. */
+.pagina-operacional .servicos-coleta{padding:6px 0}.pagina-operacional .servicos-coleta>.nota{margin:0}
+.pagina-operacional .servicos-grade{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(230px,.9fr);gap:12px;align-items:start}
+.pagina-operacional .servicos-docker{grid-column:1;grid-row:1/3}.pagina-operacional .servicos-unidades{grid-column:2;grid-row:1}.pagina-operacional .servicos-conexoes{grid-column:2;grid-row:2}
+.pagina-operacional .servicos-docker>section+section{margin-top:24px}.pagina-operacional .servicos-docker .subtitulo{font-size:13px;line-height:1.6;color:#f2ede4;margin:0 0 4px}
+.pagina-operacional .tabela{font-size:11px;line-height:1.6}.pagina-operacional .tabela :is(th,td){padding:12px 9px;border-color:#1a1e2a}.pagina-operacional .tabela thead{color:#9ba5b8}
+.pagina-operacional .tabela caption{font-size:10px;padding-bottom:10px}.pagina-operacional .tabela .botao{font-size:11px;padding:6px;min-height:32px}.pagina-operacional .tabela .barra-acoes{min-width:135px;gap:5px}
+.pagina-operacional .servicos-unidades .linha-dado,.pagina-operacional .servicos-conexoes .linha-dado{align-items:baseline;gap:7px 12px}.pagina-operacional .servicos-unidades .linha-dado strong{overflow-wrap:anywhere}
+
+/* Casa: leitura do ambiente deriva da entidade; iluminação e cenas no estilo ha-fusion (#f2ede4 quando acesa). */
+.pagina-operacional .casa-grade{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(230px,1fr);gap:14px;align-items:start}
+.pagina-operacional .luz-ambiente[data-estado=acesa]{padding:18px;border-radius:18px;background:#f2ede4;color:#11131a}
+.pagina-operacional .luz-ambiente[data-estado=acesa] :is(h3,strong,output,.status){color:#11131a}
+.pagina-operacional .luz-ambiente[data-estado=acesa] :is(.nota,.campo-rotulo,summary){color:#4f5563}
+.pagina-operacional .casa-ambiente-leitura{display:grid;grid-template-columns:56px minmax(0,1fr) auto;align-items:center;gap:14px;margin:6px 0 22px}
+.pagina-operacional .casa-ambiente-simbolo{display:grid;place-items:center;width:56px;height:56px;border:0;border-radius:16px;background:rgba(229,165,64,.22);color:#9e5f0b}
+.pagina-operacional .casa-ambiente-simbolo svg{width:28px;height:28px}.pagina-operacional .luz-ambiente[data-estado=apagada] .casa-ambiente-simbolo{background:#1a1e2a;color:#9ba5b8}.pagina-operacional .luz-ambiente[data-estado=indisponivel] .casa-ambiente-simbolo{background:#25212a;color:#e5a540}
+.pagina-operacional .casa-ambiente-identidade h3{font-size:18px;line-height:1.4;margin:0 0 4px}.pagina-operacional .casa-brilho-leitura{display:grid;gap:4px;justify-items:end}.pagina-operacional .casa-brilho-leitura>span{font-size:11px;color:#9ba5b8}.pagina-operacional .casa-brilho-leitura strong{font:650 26px 'JetBrains Mono',monospace;color:#f4f6fa}
+.pagina-operacional .casa-iluminacao .campo{margin:20px 0 12px}.pagina-operacional .casa-iluminacao output{font:600 13px 'JetBrains Mono',monospace;color:#e5a540}.pagina-operacional .casa-iluminacao details{border-top:1px solid rgba(128,128,128,.2);margin-top:16px}
+.pagina-operacional .casa-cenas .cenas{display:grid;grid-template-columns:1fr 1fr;gap:12px}.pagina-operacional .casa-cenas .cenas>.botao{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;text-align:left;gap:8px;min-height:104px;padding:16px;background:#08090d;border-color:#222736;border-radius:16px;font-size:14px}
+.pagina-operacional .casa-cenas .cenas>.botao:hover:not(:disabled){background:#1a1e2a;border-color:#e5a540}
+.pagina-operacional .casa-cenas .cenas .nota{font-size:11.5px;line-height:1.55;margin:0}.pagina-operacional .casa-inventario .lista-linhas{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+
+/* Mídia: seleção com revisão como fluxo principal; player e atalhos são contexto. */
+.pagina-operacional.tela-midia{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(240px,1fr);align-items:start;gap:12px}
+.pagina-operacional .midia-pesquisa{grid-column:1;grid-row:1}.pagina-operacional .midia-player{grid-column:2;grid-row:1}.pagina-operacional .midia-historico{grid-column:1;grid-row:2}.pagina-operacional .midia-aplicativos{grid-column:2;grid-row:2}
+.pagina-operacional .midia-pesquisa .segmentos{margin:3px 0 18px}.pagina-operacional .formulario-midia{display:grid;gap:14px;margin:0 0 18px}.pagina-operacional .formulario-midia>.botao{justify-self:start;min-width:110px}
+.pagina-operacional .formulario-midia .grade-dupla{gap:12px}.pagina-operacional .resultado-midia:not(:empty){padding-top:18px;margin-top:18px;border-top:1px solid #1a1e2a}
+.pagina-operacional .midia-sinal{height:100px;display:grid;place-items:center;margin:14px 0;background:radial-gradient(ellipse,rgba(229,165,64,.16),transparent 70%);color:#e5a540}.pagina-operacional .midia-sinal svg{width:75px;height:75px;stroke-width:1}
+.pagina-operacional .titulo-midia{font-size:20px;line-height:1.5;letter-spacing:-.025em;overflow-wrap:anywhere;margin:8px 0}.pagina-operacional .midia-player>.barra-acoes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:20px}.pagina-operacional .midia-player select{grid-column:1/-1;width:100%;font-size:12px}
+.pagina-operacional .midia-player>.barra-acoes .botao{padding:8px 5px;font-size:11px}.pagina-operacional .midia-player>.nota:last-child{font-size:10px;margin-top:16px}
+.pagina-operacional .revisao-midia{border:0;background:#08090d;border-radius:14px;padding:16px}.pagina-operacional .revisao-midia h3{font-size:20px;line-height:1.4;margin:7px 0}.pagina-operacional .revisao-midia .botao{margin:12px 8px 0 0}
+
+/* Atividade: cronologia legível e formulários preservados em regiões próprias. */
+.pagina-operacional.tela-atividade{display:grid;grid-template-columns:minmax(240px,.95fr) minmax(0,1.15fr);gap:12px;align-items:start}
+.pagina-operacional .atividade-cronologia{grid-column:1;grid-row:1}.pagina-operacional .atividade-planejamento{grid-column:2;grid-row:1;display:grid;grid-template-columns:1fr;gap:12px}
+.pagina-operacional .atividade-automacoes,.pagina-operacional .atividade-privacidade{grid-column:1/-1}.pagina-operacional .atividade-privacidade{border:0;padding:0 16px;background:#13161f;border-radius:16px}
+.pagina-operacional .atividade-cronologia>.campo{margin-bottom:16px;max-width:240px}.pagina-operacional .lista-atividade{max-height:580px;overflow:auto;overscroll-behavior:contain;padding:0 6px 0 0;margin:0;list-style:none}
+.pagina-operacional .lista-atividade .linha-dado{position:relative;display:grid;grid-template-columns:minmax(0,1fr);align-items:start;gap:5px;padding:14px 0 14px 17px;margin:0;border-bottom:1px solid #1a1e2a}
+.pagina-operacional .lista-atividade .linha-dado::before{content:'';position:absolute;left:1px;top:20px;width:5px;height:5px;border:0;border-radius:50%;background:#e5a540}.pagina-operacional .lista-atividade time{font:10px 'JetBrains Mono',monospace;color:#9ba5b8}.pagina-operacional .lista-atividade .nota{font-size:11px;margin:0}
+.pagina-operacional .atividade-planejamento .formulario-operacional{gap:12px}.pagina-operacional .atividade-planejamento .subtitulo{font-size:14px;line-height:1.5}.pagina-operacional .atividade-automacoes{display:grid;grid-template-columns:1fr 1fr;gap:0 22px}.pagina-operacional .atividade-automacoes>.painel-cabecalho{grid-column:1/-1}
+
+@media(max-width:1100px){
+ .pagina-operacional .servicos-grade{grid-template-columns:minmax(0,1.6fr) minmax(200px,1fr)}
+ .pagina-operacional .infra-analitica{grid-template-columns:minmax(0,1.4fr) minmax(200px,1fr)}
+ .pagina-operacional .infra-gauge-visual{height:125px}.pagina-operacional .infra-gauge-centro strong{font-size:21px}
+ .pagina-operacional .casa-ambiente-leitura{grid-template-columns:48px minmax(0,1fr)}.pagina-operacional .casa-ambiente-simbolo{width:48px;height:54px}.pagina-operacional .casa-brilho-leitura{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center}
+}
+@media(max-width:900px){
+ .pagina-operacional .servicos-grade{grid-template-columns:1fr 1fr}.pagina-operacional .servicos-docker{grid-column:1/-1;grid-row:auto}.pagina-operacional .servicos-unidades{grid-column:1;grid-row:auto}.pagina-operacional .servicos-conexoes{grid-column:2;grid-row:auto}
+ .pagina-operacional .casa-grade{grid-template-columns:1fr}.pagina-operacional.tela-midia{grid-template-columns:minmax(0,1.2fr) minmax(220px,1fr)}
+ .pagina-operacional.assistente-sessao .assistente-palco{grid-template-columns:1fr;height:auto}.pagina-operacional.assistente-sessao .assistente-dialogo{order:0;height:clamp(420px,calc(100svh - 240px),650px)}
+ .pagina-operacional.assistente-sessao .assistente-core-panel{order:1;height:200px;display:grid;grid-template-columns:170px minmax(0,1fr);grid-template-rows:auto 1fr auto}
+ .pagina-operacional.assistente-sessao .assistente-core-cabecalho{grid-column:1/-1}.pagina-operacional.assistente-sessao .assistente-core-orbita{grid-column:1;grid-row:2/4;width:100%;height:156px;min-height:0}.pagina-operacional.assistente-sessao .assistente-core-orbita .core-marca{width:76px;height:76px}
+ .pagina-operacional.assistente-sessao .assistente-core-leitura{grid-column:2;grid-row:2;min-height:0;border:0;align-content:center;padding:10px}.pagina-operacional.assistente-sessao .assistente-audio{grid-column:2;grid-row:3;padding:8px 10px;border:0}
+ .pagina-operacional.assistente-sessao[data-edicao-compacta=true] .assistente-core-panel{display:none}.pagina-operacional.assistente-sessao[data-edicao-compacta=true] .assistente-dialogo{height:clamp(300px,calc(100svh - 130px),480px)}
+}
+@media(max-width:760px){
+ .pagina-operacional .painel{padding:14px}.pagina-operacional .painel-cabecalho{align-items:flex-start;flex-direction:column;flex-wrap:nowrap;margin-bottom:14px}.pagina-operacional .painel-cabecalho .nota{max-width:none;flex-basis:auto;width:100%}
+ .pagina-operacional :is(.botao,input:not([type=checkbox]),select,summary){min-height:44px}.pagina-operacional :is(input,textarea,select){font-size:16px}.pagina-operacional .campo-rotulo{font-size:12px}
+ .pagina-operacional .infra-instrumentos-principais{grid-template-columns:1fr 1fr}.pagina-operacional .infra-gauge-visual{height:135px}.pagina-operacional .infra-gauge-centro strong{font-size:22px}
+ .pagina-operacional .infra-recursos,.pagina-operacional .infra-analitica,.pagina-operacional .servicos-grade,.pagina-operacional.tela-midia,.pagina-operacional.tela-atividade{grid-template-columns:1fr}
+ .pagina-operacional :is(.servicos-docker,.servicos-unidades,.servicos-conexoes,.midia-pesquisa,.midia-player,.midia-historico,.midia-aplicativos,.atividade-cronologia,.atividade-planejamento){grid-column:1;grid-row:auto}
+ .pagina-operacional .casa-inventario .lista-linhas,.pagina-operacional .atividade-automacoes,.pagina-operacional .infra-servicos-observados{grid-template-columns:1fr}
+ .pagina-operacional .midia-sinal{height:76px}.pagina-operacional .midia-sinal svg{width:58px;height:58px}.pagina-operacional .lista-atividade{max-height:380px}
+ .pagina-operacional.assistente-sessao .assistente-core-panel{grid-template-columns:125px minmax(0,1fr);height:180px}.pagina-operacional.assistente-sessao .assistente-core-orbita{height:140px}.pagina-operacional.assistente-sessao .assistente-detalhe{font-size:11px}
+ .pagina-operacional.assistente-sessao .compositor{padding:10px;gap:8px}.pagina-operacional.assistente-sessao .compositor textarea{font-size:16px;min-height:66px}.pagina-operacional.assistente-sessao .compositor button{min-width:58px;padding-inline:9px}
+}
+@media(max-width:360px){.pagina-operacional .casa-cenas .cenas{grid-template-columns:1fr}.pagina-operacional .infra-gauge{padding:9px}.pagina-operacional .infra-gauge-visual{height:115px}.pagina-operacional .infra-gauge-centro strong{font-size:19px}.pagina-operacional.assistente-sessao .assistente-dialogo .transcricao{padding:13px}.pagina-operacional .infra-cabecalho{flex-wrap:wrap}}
+@media(max-height:650px) and (min-width:901px){.pagina-operacional.assistente-sessao .assistente-palco{height:430px}}
+@media(prefers-reduced-motion:reduce){.pagina-operacional *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.movimento-reduzido .pagina-operacional *{animation:none!important;transition:none!important;scroll-behavior:auto!important}

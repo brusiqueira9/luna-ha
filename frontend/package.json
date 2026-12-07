@@ -1,0 +1,31 @@
+{
+  "name": "luna-central",
+  "private": true,
+  "version": "4.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node construir.mjs",
+    "build:tablet": "node construir-tablet.mjs",
+    "typecheck": "tsc --noEmit && tsc -p core-3d/tsconfig.json --noEmit && tsc -p charts/tsconfig.json --noEmit",
+    "lint": "eslint fontes --max-warnings 0",
+    "test": "node --test testes/*.test.mjs"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.186.0",
+    "esbuild": "0.28.2",
+    "eslint": "10.13.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.72.0"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "echarts": "6.1.0",
+    "gsap": "3.15.0",
+    "home-assistant-js-websocket": "9.8.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.186.1"
+  }
+}
