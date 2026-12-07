@@ -10,17 +10,28 @@ Central operacional e painel doméstico de produção integrados ao **Home Assis
 
 ---
 
-## Telas em Funcionamento
+## Telas em Funcionamento — Luna Vertical
 
-### Central de Comando 4.0 (Visão Geral)
-![Luna HA Central de Comando](docs/screenshots/ha-command-center-desktop.png)
+### Painel Desktop (Luna Vertical)
+![Luna HA — Luna Vertical Desktop](docs/screenshots/luna-vertical-desktop.png)
 
-### Infraestrutura & Telemetria em Tempo Real (ECharts)
-![Luna HA Infraestrutura](docs/screenshots/ha-infraestrutura-desktop.png)
+### Modo Retrato (Hero & Iluminação · Cinema, PCs & Ecossistema)
+<table>
+  <tr>
+    <td align="center">
+      <strong>Hero, Presença &amp; Iluminação</strong><br/>
+      <img src="docs/screenshots/luna-vertical-topo.png" alt="Luna Vertical - Topo" width="340" />
+    </td>
+    <td align="center">
+      <strong>Cinema, Computadores &amp; Ecossistema</strong><br/>
+      <img src="docs/screenshots/luna-vertical-infra.png" alt="Luna Vertical - Infraestrutura e Cinema" width="340" />
+    </td>
+  </tr>
+</table>
 
 ### Experiência Mobile Responsiva
 <p align="center">
-  <img src="docs/screenshots/ha-mobile.png" alt="Luna HA Mobile" width="320" />
+  <img src="docs/screenshots/luna-vertical-mobile.png" alt="Luna Vertical Mobile" width="320" />
 </p>
 
 ---
